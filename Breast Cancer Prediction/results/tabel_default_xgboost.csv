@@ -1,0 +1,13 @@
+﻿Hyperparameter,Nilai default (baseline)
+n_estimators (jumlah pohon),100
+learning_rate (eta),0.300000012
+max_depth,6
+subsample,1
+colsample_bytree,1
+gamma,0
+min_child_weight,1
+reg_lambda,1
+reg_alpha,0
+scale_pos_weight,1
+max_bin,256
+tree_method,auto

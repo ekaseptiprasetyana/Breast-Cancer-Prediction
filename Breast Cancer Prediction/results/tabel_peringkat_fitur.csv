@@ -1,0 +1,31 @@
+﻿,rank_SHAP_baseline,rank_SHAP_optimized,rank_gain_optimized
+concave points_mean,4,1,1
+radius_worst,7,2,3
+concavity_worst,5,3,9
+texture_worst,1,4,11
+concave points_worst,3,5,7
+area_se,2,6,15
+area_worst,6,7,5
+perimeter_worst,8,8,2
+texture_mean,10,9,10
+compactness_se,9,10,23
+symmetry_worst,11,11,17
+smoothness_worst,15,12,19
+smoothness_mean,12,13,21
+radius_se,19,14,16
+compactness_mean,16,15,24
+radius_mean,25,16,25
+area_mean,14,17,6
+perimeter_se,29,18,18
+smoothness_se,18,19,20
+fractal_dimension_mean,20,20,26
+concavity_mean,21,21,8
+compactness_worst,29,22,4
+texture_se,26,23,22
+symmetry_se,17,24,12
+concavity_se,22,25,13
+concave points_se,13,26,14
+symmetry_mean,24,28,27
+perimeter_mean,27,28,27
+fractal_dimension_se,23,28,27
+fractal_dimension_worst,29,28,27

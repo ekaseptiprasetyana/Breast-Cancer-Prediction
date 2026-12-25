@@ -1,0 +1,13 @@
+﻿,Nilai
+Waktu mulai,2026-12-17 16:11:23
+Waktu selesai,2026-12-17 17:10:05
+Durasi (menit),58.7
+Tanggal pelaksanaan,17 December 2026
+QUICK,False
+SEED,42
+INIT_POINTS,10
+N_ITER,40
+N_SPLITS_REPEAT,10
+NESTED_OUTER,5
+NESTED_REPEATS,1
+KAPPA,2.576

@@ -1,0 +1,9 @@
+﻿Hyperparameter,Batas bawah,Batas atas,Tipe,Ruang
+max_depth,3.0,10.0,bulat (dibulatkan),dasar + diperluas
+learning_rate,0.01,0.3,kontinu,dasar + diperluas
+n_estimators,50.0,200.0,bulat (dibulatkan),dasar + diperluas
+subsample,0.5,1.0,kontinu,dasar + diperluas
+colsample_bytree,0.5,1.0,kontinu,dasar + diperluas
+gamma,0.0,5.0,kontinu,dasar + diperluas
+min_child_weight,1.0,10.0,kontinu,hanya diperluas
+reg_lambda,0.1,10.0,kontinu,hanya diperluas
